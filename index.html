@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akhilesh Bhatt | Data Science Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f7f9fc;
+      color: #1e293b;
+    }
+    .header-section {
+      background-color: #1a202c;
+    }
+    .card {
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                  0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15),
+                  0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    .skill-badge {
+      background-color: #e2e8f0;
+      color: #334155;
+      border-radius: 9999px;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 16px;
+      border-radius: 0.5rem;
+      font-weight: 600;
+    }
+    .primary-link {
+      background-color: #4c51bf;
+      color: white;
+    }
+    .primary-link:hover {
+      background-color: #434190;
+    }
+    .secondary-link {
+      background-color: #e5e7eb;
+      color: #1f2937;
+    }
+    .secondary-link:hover {
+      background-color: #d1d5db;
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+
+  <!-- Header -->
+  <header class="header-section text-white p-4 sticky top-0 z-10 shadow-lg">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold tracking-tight">Akhilesh <span class="text-indigo-400">DS</span></a>
+      <nav class="space-x-4 hidden md:block">
+        <a href="#about" class="hover:text-indigo-400 transition">About</a>
+        <a href="#skills" class="hover:text-indigo-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-indigo-400 transition">Projects</a>
+        <a href="#contact" class="hover:text-indigo-400 transition">Contact</a>
+        <a href="assets/resume.pdf" target="_blank" class="hover:text-indigo-400 transition font-bold">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-12 items-center">
+
+        <!-- Profile Photo -->
+        <div class="md:col-span-1 flex justify-center">
+          <div class="w-64 h-64 bg-gray-300 rounded-full overflow-hidden shadow-xl">
+            <img src="assets/profile.png" alt="Akhilesh Bhatt" class="object-cover w-full h-full" />
+          </div>
+        </div>
+
+        <!-- About Text -->
+        <div class="md:col-span-2 text-center md:text-left">
+          <p class="text-xl text-gray-600 mb-2">Hello, I'm</p>
+
+          <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4 leading-tight">
+            Akhilesh Bhatt
+          </h1>
+
+          <h2 class="text-2xl font-semibold text-indigo-600 mb-6">
+            Aspiring Data Scientist | Python | ML | SQL
+          </h2>
+
+          <p class="text-lg text-gray-700 max-w-2xl mx-auto md:mx-0">
+            I am a passionate and dedicated Data Enthusiast specializing in extracting actionable insights from complex datasets. 
+            I excel in statistical analysis, machine learning model development, and data visualization. 
+            My goal is to leverage data to solve real-world problems and drive strategic decision-making. 
+            I'm currently seeking a role where I can apply my skills in Python, SQL, and cloud platforms to deliver impactful business solutions.
+          </p>
+
+          <div class="mt-8 flex justify-center md:justify-start space-x-4">
+            <a href="https://github.com/AkhileshCodeGenius" target="_blank" class="primary-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/akhilesh-bhatt-735631309" target="_blank" class="secondary-link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+      <h2 class="text-4xl font-bold mb-4 text-indigo-600">Technical Skills</h2>
+      <p class="text-xl text-gray-600 mb-10">Tools and technologies I use to build data-driven solutions.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+        <div class="card bg-white p-6 rounded-xl text-left">
+          <h3 class="font-semibold text-lg mb-3 text-gray-800 border-b pb-2">Programming</h3>
+          <ul class="space-y-2">
+            <li><span class="skill-badge">Python</span></li>
+            <li><span class="skill-badge">SQL</span></li>
+            <li><span class="skill-badge">Pandas / NumPy</span></li>
+          </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl text-left">
+          <h3 class="font-semibold text-lg mb-3 text-gray-800 border-b pb-2">Machine Learning</h3>
+          <ul class="space-y-2">
+            <li><span class="skill-badge">Regression / Classification</span></li>
+            <li><span class="skill-badge">EDA / Feature Engineering</span></li>
+            <li><span class="skill-badge">NLP</span></li>
+          </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl text-left">
+          <h3 class="font-semibold text-lg mb-3 text-gray-800 border-b pb-2">Visualization</h3>
+          <ul class="space-y-2">
+            <li><span class="skill-badge">Power BI</span></li>
+            <li><span class="skill-badge">Matplotlib / Seaborn</span></li>
+          </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl text-left">
+          <h3 class="font-semibold text-lg mb-3 text-gray-800 border-b pb-2">Tools</h3>
+          <ul class="space-y-2">
+            <li><span class="skill-badge">Git & GitHub</span></li>
+            <li><span class="skill-badge">Jupyter Notebook</span></li>
+            <li><span class="skill-badge">Excel</span></li>
+          </ul>
+        </div>
+
+        <div class="card bg-white p-6 rounded-xl text-left">
+          <h3 class="font-semibold text-lg mb-3 text-gray-800 border-b pb-2">Cloud</h3>
+          <ul class="space-y-2">
+            <li><span class="skill-badge">AWS Basics</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+      <h2 class="text-4xl font-bold mb-4 text-indigo-600">Featured Projects</h2>
+      <p class="text-xl text-gray-600 mb-12">End-to-end Data Science & ML projects.</p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="card bg-gray-50 p-6 rounded-xl text-left">
+          <h3 class="text-2xl font-bold text-gray-800 mb-3">House Price Prediction</h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Built a regression ML model to predict house prices using Python and Scikit-learn.
+          </p>
+          <a href="#" class="primary-link text-sm">View Code</a>
+        </div>
+
+        <div class="card bg-gray-50 p-6 rounded-xl text-left">
+          <h3 class="text-2xl font-bold text-gray-800 mb-3">Customer Churn Prediction</h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Used ML classification to identify customers likely to leave a service.
+          </p>
+          <a href="#" class="primary-link text-sm">View Code</a>
+        </div>
+
+        <div class="card bg-gray-50 p-6 rounded-xl text-left">
+          <h3 class="text-2xl font-bold text-gray-800 mb-3">Sales Dashboard</h3>
+          <p class="text-gray-600 text-sm mb-4">
+            Built KPI dashboard in Power BI to analyze sales performance and trends.
+          </p>
+          <a href="#" class="primary-link text-sm">View Report</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4 text-indigo-600">Get In Touch</h2>
+      <p class="text-lg text-gray-600 mb-8">Open to Data Science roles, internships, and collaborations.</p>
+
+      <p class="text-xl font-medium text-gray-800 mb-2">
+        <span class="text-indigo-600">Email:</span> bhattavi2004@gmail.com
+      </p>
+
+      <p class="text-xl font-medium text-gray-800 mb-2">
+        <span class="text-indigo-600">Phone:</span> <a href="tel:+918192073749" class="hover:underline">8192073749</a>
+      </p>
+
+      <div class="flex justify-center space-x-6 mt-4">
+        <a href="https://www.linkedin.com/in/akhilesh-bhatt-735631309" target="_blank" class="text-gray-700 hover:text-indigo-600 text-lg font-medium">LinkedIn</a>
+        <a href="https://github.com/AkhileshCodeGenius" target="_blank" class="text-gray-700 hover:text-indigo-600 text-lg font-medium">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-6 text-center text-sm">
+    <p>© 2025 Akhilesh Bhatt. Built with HTML and Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>
